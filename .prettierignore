@@ -1,0 +1,7 @@
+# Skills de terceiros para os agentes de IA
+.agents
+.claude
+skills-lock.json
+
+# Arquivos fora do projeto
+quiz-espanhol
